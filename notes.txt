@@ -1,4 +1,4 @@
-git init für den <i class="fa fa-hourglass-start
+git init // for initialiszing repository
 git add <file>
 git commit -m "ypor commit message"
 
